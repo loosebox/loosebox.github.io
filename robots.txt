@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://loosebox.github.io/sitemap.xml
+Sitemap: https://loosebox.kasunpiyumal.com/sitemap.xml
